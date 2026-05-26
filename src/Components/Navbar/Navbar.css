@@ -116,7 +116,7 @@
 
 @media (max-width: 1024px) {
   .navbar {
-    padding: 20px 6%;
+    padding: 20px 1%;
   }
 
   .nav-menu {
@@ -141,7 +141,7 @@
   .nav-mob-open {
     display: block;
     position: fixed;
-    right: 80px;
+    right: 95px;
     top: 25px;
   }
 
@@ -184,7 +184,7 @@
 
     position: absolute;
     top: 25px;
-    right: 50px;
+    right: 55px;
 
     width: 28px;
     cursor: pointer;
@@ -231,7 +231,7 @@
 
   .nav-mob-open {
     width: 28px;
-    right: 18px;
+    right: 85px;
   }
 
   .nav-mob-close {
